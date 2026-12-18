@@ -1,30 +1,40 @@
 #!/usr/bin/env python3
 """
-Hearing It Too? — counted demand, not peer proof.
+23 Reviews Mention the Wait — their own reviews name the flaw.
 
-Most cold subject lines lean on saturated shapes: a peer benchmark
-("teams like yours..."), a noticed trigger ("saw you just hired..."),
-or a proof claim ("we helped X cut Y"). A busy stranger pattern-
-matches those as automation at a glance. This formula instead reports
-a counted inbound signal: a real number of people in the recipient's
-role recently asked for one specific capability. The count is
-checkable, the period makes it current, and nothing is claimed about
-the recipient's own stack. It closes with a hearing check, not a
-meeting ask or an invented artifact: "hearing it too?" invites a
-one-word reply and stays honest if they say no. Five obvious slots
-keep it reusable; the example mirrors the formula exactly.
+Two earlier shapes failed in this field. A peer benchmark with an
+invented artifact read as automation, and a counted demand signal
+("31 ops leads asked us for audit logs — hearing it too?") was novel
+but abstract: nothing about the recipient, no loss named, no concrete
+next step. The entries that survive pairwise judging share a skeleton:
+a flaw in the recipient's own house, counted evidence, a named peer
+who fixed it, and a tiny timed ask. Almost everyone instances that
+skeleton as a checkout leak or a hiring trigger, so a busy stranger
+pattern-matches it as wallpaper.
+
+This formula keeps the skeleton and moves the flaw to the recipient's
+own public reviews. A repeated complaint in their reviews is theirs,
+verifiable in seconds, and impossible to dismiss as a generic claim:
+23 strangers already wrote the subject line for you. The peer clause
+proves the complaint is fixable, with a percentage and a day count,
+and the close offers a two-minute teardown instead of a meeting.
+Seven obvious slots keep it reusable for any business with reviews;
+the example mirrors the formula exactly.
 """
 
 import os
 
 ENTRY = (
-    "Formula: [Name], [number] [audience] asked us for "
-    "[capability] this [period] — hearing it too? "
-    "Example: Maya, 31 ops leads asked us for audit logs "
-    "this quarter — hearing it too?"
+    "Formula: [Name], [count] [company] reviews mention "
+    "[complaint] — [peer] cut theirs [x%] in [days] days; "
+    "want a 2-min teardown? "
+    "Example: Maya, 23 Northwind reviews mention 20-minute "
+    "waits — Fern cut theirs 31% in 14 days; want a "
+    "2-min teardown?"
 )
 
-SLOTS = ("[Name]", "[number]", "[audience]", "[capability]", "[period]")
+SLOTS = ("[Name]", "[count]", "[company]", "[complaint]",
+         "[peer]", "[x%]", "[days]")
 MAX_CHARS, MAX_WORDS_EXCLUSIVE = 280, 40
 
 
