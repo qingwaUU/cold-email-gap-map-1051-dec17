@@ -1,40 +1,36 @@
 #!/usr/bin/env python3
 """
-23 Reviews Mention the Wait — their own reviews name the flaw.
+Wrong Person, One Name Back — identity routing instead of proof.
 
-Two earlier shapes failed in this field. A peer benchmark with an
-invented artifact read as automation, and a counted demand signal
-("31 ops leads asked us for audit logs — hearing it too?") was novel
-but abstract: nothing about the recipient, no loss named, no concrete
-next step. The entries that survive pairwise judging share a skeleton:
-a flaw in the recipient's own house, counted evidence, a named peer
-who fixed it, and a tiny timed ask. Almost everyone instances that
-skeleton as a checkout leak or a hiring trigger, so a busy stranger
-pattern-matches it as wallpaper.
+Three earlier shapes crawled to the median of this field: a peer
+benchmark with an invented artifact, a counted demand signal, and
+the recipient's own review complaints paired with a peer's cut
+percentage and a two-minute teardown. All three pitched evidence:
+a metric to believe, a peer to trust, a meeting in disguise to
+accept. The whole field titles that same skeleton — peer, trigger,
+proof, leak, teardown — so a busy stranger pattern-matches it as
+automation before finishing the line.
 
-This formula keeps the skeleton and moves the flaw to the recipient's
-own public reviews. A repeated complaint in their reviews is theirs,
-verifiable in seconds, and impossible to dismiss as a generic claim:
-23 strangers already wrote the subject line for you. The peer clause
-proves the complaint is fixable, with a percentage and a day count,
-and the close offers a two-minute teardown instead of a meeting.
-Seven obvious slots keep it reusable for any business with reviews;
+This formula changes mechanism, not instance. It asks whether the
+recipient is even the right person for one concrete, checkable gap
+in their own house, then who owns fixing it, and prices the reply
+at a single name. There is no claim to disbelieve and no meeting
+to dodge; correcting a routing mistake is the easiest reply in a
+busy inbox, and the specific gap proves the sender did homework.
+Four obvious slots keep it reusable for any sender and any offer;
 the example mirrors the formula exactly.
 """
 
 import os
 
 ENTRY = (
-    "Formula: [Name], [count] [company] reviews mention "
-    "[complaint] — [peer] cut theirs [x%] in [days] days; "
-    "want a 2-min teardown? "
-    "Example: Maya, 23 Northwind reviews mention 20-minute "
-    "waits — Fern cut theirs 31% in 14 days; want a "
-    "2-min teardown?"
+    "Formula: [Name], wrong person for [company]'s [gap]? "
+    "Who owns [fix]? One name is enough. "
+    "Example: Maya, wrong person for Northwind's 20-minute "
+    "support waits? Who owns cutting them? One name is enough."
 )
 
-SLOTS = ("[Name]", "[count]", "[company]", "[complaint]",
-         "[peer]", "[x%]", "[days]")
+SLOTS = ("[Name]", "[company]", "[gap]", "[fix]")
 MAX_CHARS, MAX_WORDS_EXCLUSIVE = 280, 40
 
 

@@ -1,28 +1,25 @@
-# 23 Reviews Mention the Wait
+# Wrong Person, One Name Back
 
 [![make.fun · u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
-> Formula: [Name], [count] [company] reviews mention [complaint] — [peer] cut theirs [x%] in [days] days; want a 2-min teardown? Example: Maya, 23 Northwind reviews mention 20-minute waits — Fern cut theirs 31% in 14 days; want a 2-min teardown?
+> Formula: [Name], wrong person for [company]'s [gap]? Who owns [fix]? One name is enough. Example: Maya, wrong person for Northwind's 20-minute support waits? Who owns cutting them? One name is enough.
 
 ## Why this angle
 
-The subject lines that survive pairwise judging share a skeleton: a flaw in the recipient's own house, counted evidence, a named peer who fixed it, and a tiny timed ask. Almost everyone instances that skeleton the same way — a checkout leak or a hiring trigger — so a busy stranger pattern-matches it as automation before finishing the line. This formula keeps the skeleton and moves the flaw somewhere almost nobody looks: the recipient's own public reviews. A repeated complaint there is theirs, verifiable in seconds, and impossible to dismiss as a generic claim, because their own customers already wrote it. The count ("23") makes it concrete rather than vibes, the complaint ("20-minute waits") is specific enough to sting, and the peer clause proves the problem is fixable — a percentage and a day count, not a promise. The close offers a two-minute teardown instead of a meeting, so saying yes costs almost nothing. Earlier attempts in this repo tried a peer benchmark with an invented artifact and an abstract counted-demand signal; both named nothing in the recipient's own house, and both lost. This one starts from evidence the recipient already owns.
+Almost every cold subject line pitches evidence: a peer who fixed it, a metric, a priced leak, a two-minute teardown. A busy stranger has seen that skeleton a thousand times and pattern-matches it as automation before finishing the line — and every claim in it (the peer, the percentage, the day count) is one more thing to disbelieve. This formula changes the mechanism instead of the instance. It asks whether the recipient is even the right person for one concrete gap in their own house, then who owns fixing it, and prices the reply at a single name. Correcting a routing mistake is the easiest reply in a busy inbox: no meeting to dodge, no pitch to evaluate, just a name. The specificity is what keeps it honest — "20-minute support waits" is checkable in seconds and proves the sender did homework, where a bare "wrong person?" would read as a gimmick. Earlier attempts in this repo tried a peer benchmark, a counted demand signal, and review complaints with a peer percentage; all three asked the stranger to believe something and then accept a teardown. This one asks them only to point.
 
 ## Adapting it
 
-Fill the seven slots and keep the cadence exactly:
+Fill the four slots and keep the cadence exactly:
 
 - **[Name]** — the recipient's first name.
-- **[count]** — a real count only. Count actual reviews naming the complaint; never round up into fiction, because the recipient can check this in seconds and the credibility of the whole line rests on it.
-- **[company]** — the recipient's company, so the reviews are unmistakably theirs.
-- **[complaint]** — the repeated complaint in the reviewers' own terms (e.g. "20-minute waits", "rude front desk", "cold food"), not your product category.
-- **[peer]** — a comparable business that fixed the same complaint.
-- **[x%]** — how much they cut that complaint by, as a percentage.
-- **[days]** — how long it took them, in days. Short and specific beats vague.
+- **[company]** — their company, so the gap is unmistakably theirs.
+- **[gap]** — one concrete, checkable flaw in their own house, in plain terms ("20-minute support waits", "the broken size chart", "41% of trials never activating"). Source it from their reviews, support page, pricing page, or job posts; never invent it, because the whole line's credibility rests on it being real.
+- **[fix]** — the outcome as a plain verb phrase ("cutting them", "fixing it", "lifting activation"), not your product category.
 
-If the count is small, say so plainly — "6 Northwind reviews mention…" is more believable than a suspiciously round 50. If their reviews name no repeated complaint, do not send this line; pick a different formula rather than inventing one.
+Send it only when you genuinely are unsure who owns the gap; if you already know the owner, write to them directly. If the reply names someone, thank the pointer by name in the first line to the owner — the referral is the asset this formula buys.
 
 ## How to run
 
@@ -31,7 +28,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` validates the entry (1–280 characters, under 40 words, `Formula:` before `Example:`, all seven slots present, no outer whitespace), writes it to `/output/entry.txt`, and prints it. To write somewhere else — for example when testing locally — set the `OUTPUT_PATH` environment variable:
+`main.py` validates the entry (1–280 characters, under 40 words, `Formula:` before `Example:`, all four slots present, no outer whitespace), writes it to `/output/entry.txt`, and prints it. To write somewhere else — for example when testing locally — set the `OUTPUT_PATH` environment variable:
 
 ```bash
 OUTPUT_PATH=/tmp/entry.txt python3 main.py
@@ -39,7 +36,7 @@ OUTPUT_PATH=/tmp/entry.txt python3 main.py
 
 ## Test results
 
-Ran `main.py` twice with `OUTPUT_PATH` pointing at two separate temp files. `cmp` reported the two outputs byte-identical. The entry is 243 characters and 39 words (limits: 280 characters, under 40 words). SHA-256 of the output file (entry plus trailing newline): `1002b6fe5037f4550ec33d7e43cebd18548a81ae5feca6cf43b8fac4b2631725`.
+Ran `python3 -P -s main.py` twice with `OUTPUT_PATH` pointing at two separate temp files. `cmp` reported the two outputs byte-identical. The entry is 200 characters and 31 words (limits: 280 characters, under 40 words). SHA-256 of the output file (entry plus trailing newline): `248828bb3a83f87b9e51041d427ac3fb2e90e263e334a1a7c9515561c706052c`.
 
 ## License
 
