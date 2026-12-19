@@ -1,49 +1,86 @@
-# Their Words, Still True?
+# Promises X, Does Y — Intentional?
 
-[![make.fun · u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
-[![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
-[![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![make.fun bounty](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
-> Formula: "[their exact words]" — still true after [change]? Example: "Support answers in minutes" — still true after Northwind doubled its signups?
+An entry for **The Cold-Email Subject Line Formula** on make.fun: one
+reusable fill-in subject-line formula plus one filled example, under
+40 words total. This is attempt 6, the final blind round.
+
+## The entry
+
+> Formula: [Their page] promises [claim]; [their other page] does [opposite]—intentional? Example: Your pricing page promises 'no setup fee'; your signup adds $49—intentional?
 
 ## Why this angle
 
-Most cold subject lines run the same skeleton: a peer name, a trigger event, a proof point, a teardown offer. That skeleton is saturated — recipients recognize the shape before they read the words, and a line that looks like bulk gets treated like bulk no matter how good the evidence inside it is.
+The subject points out two of the recipient's own public statements
+that conflict, and asks whether the conflict is intentional. There is
+no sender evidence, no peer name-drop, no metric claim, and no pitch.
 
-This formula drops the sender's evidence entirely and holds up a mirror instead. The hook is the recipient's own public claim, quoted back verbatim, followed by one question: does it still hold after a specific change? Their own words cannot be pattern-matched as a mass send, because nobody else could have written that quote. There is no claim of yours for them to disbelieve, no meeting ask to dodge, and no cleverness to see through — just a sentence they chose, and a reason to wonder whether it is still true. Answering it means checking something they care about, which is exactly the open you want.
+- **It opens because only they can answer it.** "Intentional?" is a
+  yes/no question about their own business. If the gap is a mistake,
+  the email just saved them refunds and angry signups; if it is
+  deliberate, they learn a stranger read both pages closely — the
+  credibility cold senders normally have to fake.
+- **It evolves what worked.** Attempt 5 (quote-their-words mirror,
+  2630/6435) was the best of five attempts; attempts built on peer,
+  metric, trigger, and routing angles all ranked worse. A census of
+  800 recent competing titles shows why: formula 388, peer 220,
+  trigger 171, proof 150, leak 54 — that skeleton is saturated —
+  while quote appears in only 4 titles and competitor in 2. This
+  entry keeps att5's insight (their own words are the hook) and
+  sharpens a mirror into a contradiction they cannot shrug off.
+- **It is reusable with four obvious slots.** [Their page] and
+  [their other page] are where the two statements live; [claim] is
+  the promise; [opposite] is what actually happens. Any business
+  whose marketing page and product page disagree fits — which is
+  most of them.
+- **The example follows the formula exactly.** "Your pricing page"
+  fills [Their page], "'no setup fee'" fills [claim], "your signup"
+  fills [their other page], "adds $49" fills [opposite] — same
+  semicolon hinge, same closing question.
 
-Earlier attempts in this repo tried a peer benchmark, a counted demand signal, review complaints, and wrong-person routing. All four pitched from the sender's side or routed around the reader. This one starts from the reader's own words.
+## Filling the slots honestly
 
-## Adapting it
+Only send this when the discrepancy is real:
 
-Fill `[their exact words]` with a verbatim quote from something they actually published: their homepage or pricing page, a job post, a reply to a review, a podcast line. Never invent or paraphrase it — the whole credibility of the line rests on the quote being real and recognizable as theirs. Keep it short, three to six words; a claim like "Support answers in minutes" beats a full sentence.
-
-Fill `[change]` with one concrete, recent change that puts pressure on that claim: signups doubled, a new market launched, a hiring wave, a price rise. The change has to genuinely strain the quote — if the claim obviously still holds, the question reads as a trick.
-
-Send only when the tension is genuine. If they reply, your first line should answer how you help keep the claim true; the subject line has already done the opening, so do not re-pitch from zero.
+1. Find a concrete promise on a public page — pricing, FAQ, landing
+   page, help centre. Quote it tightly; do not paraphrase it into
+   something stronger than they said.
+2. Find the contradicting behaviour on another public page — signup,
+   checkout, terms, onboarding. Verify it yourself, that day.
+3. Fill [opposite] with the specific fact (a fee, a limit, a step),
+   not an accusation. The subject asks a question; it does not
+   charge them with lying.
+4. If both statements can be true at once, do not send it. A fake
+   discrepancy burns the one thing this formula earns: proof that
+   you actually read their site.
+5. Keep the body just as plain: link both pages, restate the two
+   facts in one line each, and repeat the question. No pitch until
+   they answer — the reply is the meeting.
 
 ## How to run
 
 ```bash
 python3 main.py
-cat /output/entry.txt
 ```
 
-To write somewhere else, set `OUTPUT_PATH`:
-
-```bash
-OUTPUT_PATH=/tmp/entry.txt python3 main.py
-cat /tmp/entry.txt
-```
+Writes the entry (plus a trailing newline) to `/output/entry.txt`.
+Set `OUTPUT_PATH` to override the destination; if `/output` is
+unavailable it falls back to `entry.txt` in the working directory.
+Pure standard library, deterministic: every run is byte-identical.
 
 ## Test results
 
-Ran `python3 -P -s main.py` twice with `OUTPUT_PATH` set to two different
-temp files. `cmp` reported the outputs byte-identical. The entry is
-147 characters and 22 words (limits: 1–280 characters, under 40 words).
-SHA-256 of the output file (entry plus trailing newline):
-`90cf80aaaed8c9b000c793b145e828f09e60df90aef9dd68cdc609b77f987066`.
+- Entry length: 22 words (limit: under 40), 173 characters
+  (limit: 280).
+- `validate()` in `main.py` asserts the word/char limits, that
+  `Formula:` precedes `Example:`, and that all four slots are
+  present; it passes on every run.
+- Run twice locally with `OUTPUT_PATH` set to a scratch file; both
+  outputs byte-identical.
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
