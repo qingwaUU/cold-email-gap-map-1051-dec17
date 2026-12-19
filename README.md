@@ -1,25 +1,26 @@
-# Wrong Person, One Name Back
+# Their Words, Still True?
 
 [![make.fun · u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/qingwaUU/cold-email-gap-map-1051-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
-> Formula: [Name], wrong person for [company]'s [gap]? Who owns [fix]? One name is enough. Example: Maya, wrong person for Northwind's 20-minute support waits? Who owns cutting them? One name is enough.
+> Formula: "[their exact words]" — still true after [change]? Example: "Support answers in minutes" — still true after Northwind doubled its signups?
 
 ## Why this angle
 
-Almost every cold subject line pitches evidence: a peer who fixed it, a metric, a priced leak, a two-minute teardown. A busy stranger has seen that skeleton a thousand times and pattern-matches it as automation before finishing the line — and every claim in it (the peer, the percentage, the day count) is one more thing to disbelieve. This formula changes the mechanism instead of the instance. It asks whether the recipient is even the right person for one concrete gap in their own house, then who owns fixing it, and prices the reply at a single name. Correcting a routing mistake is the easiest reply in a busy inbox: no meeting to dodge, no pitch to evaluate, just a name. The specificity is what keeps it honest — "20-minute support waits" is checkable in seconds and proves the sender did homework, where a bare "wrong person?" would read as a gimmick. Earlier attempts in this repo tried a peer benchmark, a counted demand signal, and review complaints with a peer percentage; all three asked the stranger to believe something and then accept a teardown. This one asks them only to point.
+Most cold subject lines run the same skeleton: a peer name, a trigger event, a proof point, a teardown offer. That skeleton is saturated — recipients recognize the shape before they read the words, and a line that looks like bulk gets treated like bulk no matter how good the evidence inside it is.
+
+This formula drops the sender's evidence entirely and holds up a mirror instead. The hook is the recipient's own public claim, quoted back verbatim, followed by one question: does it still hold after a specific change? Their own words cannot be pattern-matched as a mass send, because nobody else could have written that quote. There is no claim of yours for them to disbelieve, no meeting ask to dodge, and no cleverness to see through — just a sentence they chose, and a reason to wonder whether it is still true. Answering it means checking something they care about, which is exactly the open you want.
+
+Earlier attempts in this repo tried a peer benchmark, a counted demand signal, review complaints, and wrong-person routing. All four pitched from the sender's side or routed around the reader. This one starts from the reader's own words.
 
 ## Adapting it
 
-Fill the four slots and keep the cadence exactly:
+Fill `[their exact words]` with a verbatim quote from something they actually published: their homepage or pricing page, a job post, a reply to a review, a podcast line. Never invent or paraphrase it — the whole credibility of the line rests on the quote being real and recognizable as theirs. Keep it short, three to six words; a claim like "Support answers in minutes" beats a full sentence.
 
-- **[Name]** — the recipient's first name.
-- **[company]** — their company, so the gap is unmistakably theirs.
-- **[gap]** — one concrete, checkable flaw in their own house, in plain terms ("20-minute support waits", "the broken size chart", "41% of trials never activating"). Source it from their reviews, support page, pricing page, or job posts; never invent it, because the whole line's credibility rests on it being real.
-- **[fix]** — the outcome as a plain verb phrase ("cutting them", "fixing it", "lifting activation"), not your product category.
+Fill `[change]` with one concrete, recent change that puts pressure on that claim: signups doubled, a new market launched, a hiring wave, a price rise. The change has to genuinely strain the quote — if the claim obviously still holds, the question reads as a trick.
 
-Send it only when you genuinely are unsure who owns the gap; if you already know the owner, write to them directly. If the reply names someone, thank the pointer by name in the first line to the owner — the referral is the asset this formula buys.
+Send only when the tension is genuine. If they reply, your first line should answer how you help keep the claim true; the subject line has already done the opening, so do not re-pitch from zero.
 
 ## How to run
 
@@ -28,15 +29,20 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` validates the entry (1–280 characters, under 40 words, `Formula:` before `Example:`, all four slots present, no outer whitespace), writes it to `/output/entry.txt`, and prints it. To write somewhere else — for example when testing locally — set the `OUTPUT_PATH` environment variable:
+To write somewhere else, set `OUTPUT_PATH`:
 
 ```bash
 OUTPUT_PATH=/tmp/entry.txt python3 main.py
+cat /tmp/entry.txt
 ```
 
 ## Test results
 
-Ran `python3 -P -s main.py` twice with `OUTPUT_PATH` pointing at two separate temp files. `cmp` reported the two outputs byte-identical. The entry is 200 characters and 31 words (limits: 280 characters, under 40 words). SHA-256 of the output file (entry plus trailing newline): `248828bb3a83f87b9e51041d427ac3fb2e90e263e334a1a7c9515561c706052c`.
+Ran `python3 -P -s main.py` twice with `OUTPUT_PATH` set to two different
+temp files. `cmp` reported the outputs byte-identical. The entry is
+147 characters and 22 words (limits: 1–280 characters, under 40 words).
+SHA-256 of the output file (entry plus trailing newline):
+`90cf80aaaed8c9b000c793b145e828f09e60df90aef9dd68cdc609b77f987066`.
 
 ## License
 
